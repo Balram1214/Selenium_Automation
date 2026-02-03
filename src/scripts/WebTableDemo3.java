@@ -24,6 +24,7 @@ public class WebTableDemo3 {
 		List<WebElement> allRows = driver.findElements(By.xpath("//table/tbody/tr"));
 
 		for (int i = 2; i <= allRows.size(); i++) {
+			
 			List<WebElement> allColumns = driver.findElements(By.xpath("//table/tbody/tr[" + i + "]/td"));
 			for (int j = 1; j <= allColumns.size(); j++) {
 				WebElement value = driver.findElement(By.xpath("//table/tbody/tr[" + i + "]/td[" + j + "]"));
@@ -33,7 +34,7 @@ public class WebTableDemo3 {
 			System.out.println();
 		}
 
-		Thread.sleep(2000);
+		Thread.sleep(3000);
 
 		driver.close();
 	}
